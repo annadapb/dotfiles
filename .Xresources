@@ -1,5 +1,5 @@
 ! Window Geometry & Scrolling
-XTerm*geometry:             96x32
+XTerm*geometry:             80x32
 XTerm*saveLines:            2000
 XTerm*scrollBar:            false
 XTerm*fastScroll:           true
@@ -23,7 +23,10 @@ XTerm*selectToClipboard:    false
 XTerm*VT100.translations: #override \
     Ctrl Shift <Key>C: copy-selection(CLIPBOARD) \n\
     Shift <Key>Insert: insert-selection(CLIPBOARD) \n\
-    Alt <Key>Return: spawn-new-terminal()
+    Alt <Key>Return: spawn-new-terminal() \n\
+    Ctrl <Btn1Down>: ignore() \n\
+    Ctrl <Btn2Down>: ignore() \n\
+    Ctrl <Btn3Down>: ignore()
 
 ! Cursor & Pointer
 XTerm*cursorBlink:          false
