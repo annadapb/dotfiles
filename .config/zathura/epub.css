@@ -1,0 +1,85 @@
+@font-face {
+  font-family: "SourceSerif4";
+  src: url("file:///home/annada/.fonts/SourceSerif4/static/SourceSerif4-Italic.ttf");
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "SourceSerif4";
+  src: url("file:///home/annada/.fonts/SourceSerif4/static/SourceSerif4-Bold.ttf");
+  font-weight: bold;
+}
+
+@font-face {
+  font-family: "SourceSerif4";
+  src: url("file:///home/annada/.fonts/SourceSerif4/static/SourceSerif4-BoldItalic.ttf");
+  font-weight: bold;
+  font-style: italic;
+}
+
+code, pre {
+  font-family: monospace !important;
+  font-size: 0.9em !important;
+}
+
+@page {
+    size: a4;
+    margin: 3.5em !important;
+}
+
+body {
+    font-family: "SourceSerif4", serif !important;
+    font-size: 12pt !important;
+    line-height: 1.5em !important;
+    background: #FFE;
+}
+
+p {
+    font-family: "SourceSerif4", serif !important;
+    text-align: justify !important;
+    hypens: auto !important;
+    margin-bottom: 0.8em !important;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    text-indent: 1.5em !important;
+}
+
+h1 + p, h2 + p, h3 + p, hr + p, blockquote + p {
+    text-indent: 0 !important;
+}
+
+h1, h2, h3, h4 {
+    page-break-after: avoid !important;
+    text-align: left !important;
+    hyphens: none !important;
+}
+
+figure, blockquote, pre, table {
+    page-break-inside: avoid !important;
+}
+
+img, svg {
+    max-width: 100% !important;
+    height: auto !important;
+    display: block !important;
+    margin: 1em auto !important;
+}
+
+pre {
+    white-space: pre-wrap !important;
+    word-wrap: break-word !important;
+    margin: 1em 0 !important;
+    padding: 0.6em !important;
+}
+
+blockquote {
+    margin: 1em 1.5em !important;
+    padding-left: 1em !important;
+    border-left: 2px solid #888 !important;
+    font-style: italic;
+}
+
+a {
+    text-decoration: none !important;
+    color: inherit !important;
+}
