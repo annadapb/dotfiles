@@ -18,6 +18,9 @@ XTerm*scaleHeight:          1.0
 XTerm*allowWindowOps:       false
 XTerm*printerControlMode:   0
 
+! Remove hard line breaks when copying
+UXTerm*trimSelection: true
+
 ! Selection & Clipboard (Restores Middle-Click)
 XTerm*selectToClipboard:    false
 XTerm*VT100.translations: #override \
