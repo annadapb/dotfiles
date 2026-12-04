@@ -1,6 +1,14 @@
 @font-face {
   font-family: "SourceSerif4";
+  src: url("file:///home/annada/.fonts/SourceSerif4/static/SourceSerif4-Regular.ttf");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "SourceSerif4";
   src: url("file:///home/annada/.fonts/SourceSerif4/static/SourceSerif4-Italic.ttf");
+  font-weight: normal;
   font-style: italic;
 }
 
@@ -8,6 +16,7 @@
   font-family: "SourceSerif4";
   src: url("file:///home/annada/.fonts/SourceSerif4/static/SourceSerif4-Bold.ttf");
   font-weight: bold;
+  font-style: normal;
 }
 
 @font-face {
@@ -17,69 +26,155 @@
   font-style: italic;
 }
 
-code, pre {
-  font-family: monospace !important;
-  font-size: 0.9em !important;
+
+@font-face {
+  font-family: "InterUI";
+  src: url("file:///home/annada/.fonts/InterUI/InterVariable.ttf");
+  font-weight: normal;
+  font-style: normal;
 }
+
+@font-face {
+  font-family: "InterUI";
+  src: url("file:///home/annada/.fonts/InterUI/InterVariable-Italic.ttf");
+  font-weight: normal;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "InterUI";
+  src: url("file:///usr/local/texlive/current/texmf-dist/fonts/opentype/public/inter/Inter-Bold.otf");
+  font-weight: bold;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "InterUI";
+  src: url("file:///usr/local/texlive/current/texmf-dist/fonts/opentype/public/inter/Inter-BoldItalic.otf");
+  font-weight: bold;
+  font-style: italic;
+}
+
+
+@font-face {
+  font-family: "CommitMono";
+  src: url("file:///home/annada/.fonts/CommitMono/CommitMono-475-Regular.otf");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "CommitMono";
+  src: url("file:///home/annada/.fonts/CommitMono/CommitMono-475-Italic.otf");
+  font-weight: normal;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "CommitMono";
+  src: url("file:///home/annada/.fonts/CommitMono/CommitMono-700-Regular.otf");
+  font-weight: bold;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "CommitMono";
+  src: url("file:///home/annada/.fonts/CommitMono/CommitMono-700-Italic.otf");
+  font-weight: bold;
+  font-style: italic;
+}
+
+
 
 @page {
-    size: a4;
-    margin: 3.5em !important;
+  size: a4 !important;
+  margin: 3.5em !important;
 }
 
+html, body, section, article, main, div, p {
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+
+
 body {
-    font-family: "SourceSerif4", serif !important;
-    font-size: 12pt !important;
-    line-height: 1.5em !important;
-    background: #FFE;
+  background: #FFE !important;
+}
+
+body, p, div, span, li, blockquote, dd, dt {
+  font-family: "SourceSerif4", serif !important;
+  font-size: 12pt !important;
+  line-height: 1.5 !important;
 }
 
 p {
-    font-family: "SourceSerif4", serif !important;
-    text-align: justify !important;
-    hypens: auto !important;
-    margin-bottom: 0.8em !important;
-    margin-top: 0 !important;
-    margin-bottom: 0 !important;
-    text-indent: 1.5em !important;
+  text-align: justify !important;
+  hyphens: auto !important;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  text-indent: 1.5em !important;
 }
 
 h1 + p, h2 + p, h3 + p, hr + p, blockquote + p {
-    text-indent: 0 !important;
+  text-indent: 0 !important;
+}
+
+
+
+h1, h2, h3, h4, h5, h6, th, caption, figcaption {
+  font-family: "InterUI", sans-serif !important;
 }
 
 h1, h2, h3, h4 {
-    page-break-after: avoid !important;
-    text-align: left !important;
-    hyphens: none !important;
+  page-break-after: avoid !important;
+  text-align: left !important;
+  hyphens: none !important;
 }
 
-figure, blockquote, pre, table {
-    page-break-inside: avoid !important;
-}
+h1 { font-size: 1.6em !important; }
+h2 { font-size: 1.35em !important; }
+h3 { font-size: 1.15em !important; }
 
-img, svg {
-    max-width: 100% !important;
-    height: auto !important;
-    display: block !important;
-    margin: 1em auto !important;
-}
-
-pre {
-    white-space: pre-wrap !important;
-    word-wrap: break-word !important;
-    margin: 1em 0 !important;
-    padding: 0.6em !important;
-}
-
-blockquote {
-    margin: 1em 1.5em !important;
-    padding-left: 1em !important;
-    border-left: 2px solid #888 !important;
-    font-style: italic;
+sup, sub {
+  font-size: 0.75em !important;
 }
 
 a {
-    text-decoration: none !important;
-    color: inherit !important;
+  text-decoration: none !important;
+  color: inherit !important;
+}
+
+
+
+code, pre, kbd, samp, tt {
+  font-family: "CommitMono", monospace !important;
+  font-size: 0.9em !important;
+}
+
+pre {
+  white-space: pre-wrap !important;
+  word-wrap: break-word !important;
+  margin: 1em 0 !important;
+  padding: 0.6em !important;
+}
+
+blockquote {
+  margin: 1em 1.5em !important;
+  padding-left: 1em !important;
+  border-left: 2px solid #888 !important;
+  font-style: italic;
+}
+
+img, svg {
+  max-width: 100% !important;
+  height: auto !important;
+  display: block !important;
+  margin: 1em auto !important;
+}
+
+figure, blockquote, pre, table {
+  page-break-inside: avoid !important;
 }
