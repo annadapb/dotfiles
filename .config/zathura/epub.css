@@ -111,8 +111,8 @@ body, p, div, span, li, blockquote, dd, dt {
 }
 
 p {
-  text-align: justify !important;
-  hyphens: auto !important;
+  text-align: left !important;
+  hyphens: none !important;
   margin-top: 0 !important;
   margin-bottom: 0 !important;
   text-indent: 1.5em !important;
