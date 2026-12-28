@@ -12,6 +12,7 @@ trap 'rm -f "$TEMP_FILE"' EXIT
 
 # 2. Select all and copy the text
 sleep 0.1
+xclip -selection clipboard -i < /dev/null
 xdotool key --clearmodifiers ctrl+a ctrl+c
 sleep 0.1
 

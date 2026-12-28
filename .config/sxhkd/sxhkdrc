@@ -1,16 +1,3 @@
-# --- Rofi Shortcuts ---
-super + Return
-    rofi -show drun
-super + backslash
-    rofi -show window
-super + equal
-    rofi -show calc
-super + bracketright
-    CM_LAUNCHER=rofi clipmenu -i
-super + bracketleft
-    rofi -show run
-
-
 super + g 
 	,ed
 
