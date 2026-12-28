@@ -1,0 +1,34 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Ensure configuration and data directories exist on host before binding
+mkdir -p "$HOME/.gemini" "$HOME/.config"
+
+exec bwrap \
+  --ro-bind /usr /usr \
+  --ro-bind /lib /lib \
+  --ro-bind-try /lib64 /lib64 \
+  --ro-bind /bin /bin \
+  --ro-bind /etc /etc \
+  --proc /proc \
+  --dev /dev \
+  --tmpfs /tmp \
+  --tmpfs "$HOME" \
+  --ro-bind-try "$HOME/.local/bin" "$HOME/.local/bin" \
+  --ro-bind-try "$HOME/.opt/bin" "$HOME/.opt/bin" \
+  --bind-try "$HOME/.gemini" "$HOME/.gemini" \
+  --bind-try "$HOME/.config" "$HOME/.config" \
+  --bind-try "$HOME/.gitconfig" "$HOME/.gitconfig" \
+  --ro-bind-try /tmp/.X11-unix /tmp/.X11-unix \
+  --ro-bind-try "${XAUTHORITY:-$HOME/.Xauthority}" "${XAUTHORITY:-$HOME/.Xauthority}" \
+  --ro-bind-try "$HOME/.cache/fontconfig" "$HOME/.cache/fontconfig" \
+  --bind "$PWD" "$PWD" \
+  --chdir "$PWD" \
+  --setenv HOME "$HOME" \
+  --setenv PATH "$PATH" \
+  --setenv EDITOR "xterm -e kak --" \
+  --setenv VISUAL "xterm -e kak --" \
+  --unshare-all \
+  --share-net \
+  --die-with-parent \
+  -- agy ${@+"$@"}
